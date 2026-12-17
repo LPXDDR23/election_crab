@@ -1,0 +1,3 @@
+# Core bot is stdlib-only (urllib + sqlite3): no install needed to scrape raw data.
+# Optional, only for `bot.py export --format xlsx`:
+openpyxl>=3.1

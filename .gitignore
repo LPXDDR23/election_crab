@@ -1,0 +1,17 @@
+# Scraped raw & processed data
+data/
+*.db
+*.duckdb
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
